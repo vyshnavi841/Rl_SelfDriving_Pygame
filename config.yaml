@@ -1,0 +1,13 @@
+ppo_params:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  gamma: 0.99
+
+env_params:
+  num_rays: 5
+  max_steps_per_episode: 1000
+  ray_length: 200
+
+training:
+  total_timesteps: 100000

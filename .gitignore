@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Keep results and models since they are required for submission, but usually they'd be ignored
+# We will only ignore temp test files
+check.py
+manual_test.py
